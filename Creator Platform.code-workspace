@@ -1,0 +1,7 @@
+{
+  "folders": [{ "path": "." }],
+  "settings": {
+    "files.exclude": { "**/.next": true, "**/.next-e2e": true },
+    "search.exclude": { "**/node_modules": true, "**/.demo": true, "**/.next*": true }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-18",
+  "unit_component_and_embedded_sql_tests": 42,
+  "postgresql_rls_tests": 13,
+  "e2e_tests": 3,
+  "e2e_status": "passed",
+  "lint": 0,
+  "typecheck": 0,
+  "production_build": "passed",
+  "production_audit_alerts": 0,
+  "development_audit_high_alerts": 17,
+  "pilot_status": "partial: external Supabase/Auth/Storage and sandbox billing not validated"
+}

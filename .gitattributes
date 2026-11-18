@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+docs/PLANO_MESTRE.md whitespace=-blank-at-eol
+docs/PROMPT_ORIGINAL.md whitespace=-blank-at-eol

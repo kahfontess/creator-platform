@@ -1,0 +1,13 @@
+{
+  "scope": "Synthetic demo JSON backup/restore smoke; no PostgreSQL/Storage backup tested",
+  "byte_identical": true,
+  "counts_match": true,
+  "counts": {
+    "organizations": 10,
+    "organization_members": 10,
+    "brands": 5,
+    "creators": 4,
+    "campaigns": 3,
+    "deliverables": 3
+  }
+}
