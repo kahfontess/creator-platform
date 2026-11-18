@@ -1,0 +1,12 @@
+node_modules
+.next
+.demo
+.tooling
+coverage
+package-lock.json
+docs/PLANO_MESTRE.md
+docs/PROMPT_ORIGINAL.md
+
+.next-e2e
+playwright-report
+test-results

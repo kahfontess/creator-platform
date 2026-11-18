@@ -1,0 +1,5 @@
+-- No automatic production seed. Synthetic authenticated fixtures are built transactionally
+-- by npm run db:test (always rolled back) and tests/database.test.ts (embedded PostgreSQL).
+-- For the navigable demo, src/server/repositories/demo-store.ts provides seed().
+-- For real local Supabase, create a user via /login, then the organization via /onboarding.
+-- This avoids permanent test passwords and auth.users seeds that bypass normal sign-up.
