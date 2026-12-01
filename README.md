@@ -6,7 +6,7 @@ Projeto pessoal de Carlos Fontes: aplicação em pt-BR para agências boutique, 
 
 A publicação de portfólio é uma **apresentação estática do MVP**, separada da aplicação completa. Mostra capturas reais da agência fictícia Aurora Studio, um roteiro navegável das funcionalidades e a arquitetura. Não oferece login, cadastros online, cobrança, upload ou conexão a contas externas.
 
-Código-fonte: [kahfontess/creator-platform](https://github.com/kahfontess/creator-platform). A apresentação é preparada em `dist/presentation` com `npm run presentation:build`; o endereço publicado e as verificações constam em [PRESENTATION.md](docs/PRESENTATION.md). O workflow `presentation.yml` publica apenas cinco arquivos permitidos e `.nojekyll`, sem dependências da aplicação, arquivos `.env` ou registros locais.
+Apresentação pública: [Creator Platform](https://kahfontess.github.io/creator-platform/). Código-fonte: [kahfontess/creator-platform](https://github.com/kahfontess/creator-platform). A apresentação é preparada em `dist/presentation` com `npm run presentation:build`; o endereço publicado e as verificações constam em [PRESENTATION.md](docs/PRESENTATION.md). O workflow `presentation.yml` publica apenas cinco arquivos permitidos e `.nojekyll`, sem dependências da aplicação, arquivos `.env` ou registros locais.
 
 Para usar a aplicação completa, siga as instruções locais abaixo. `DEMO_MODE` continua bloqueado em produção. Supabase e billing reais continuam pendentes; a apresentação não altera esses limites.
 
