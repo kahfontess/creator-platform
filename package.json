@@ -6,6 +6,7 @@
     "node": ">=24.15.0"
   },
   "scripts": {
+    "presentation:build": "node scripts/build-presentation.mjs",
     "dev": "node scripts/run.mjs next dev --hostname 127.0.0.1",
     "build": "node scripts/run.mjs next build",
     "start": "node scripts/run.mjs next start --hostname 127.0.0.1",

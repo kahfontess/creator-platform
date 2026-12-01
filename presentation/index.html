@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Creator Platform: estudo de um MVP pessoal para organizar marcas, criadores, campanhas e entregas. Conheça o fluxo, as telas reais e a arquitetura do projeto.">
+  <meta name="theme-color" content="#256c52">
+  <title>Creator Platform · Apresentação do MVP</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tour.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="header wrap">
+    <a class="brand" href="#inicio" aria-label="Creator Platform, início"><span class="brand-mark" aria-hidden="true">c</span><span><b>creator</b> platform</span></a>
+    <nav aria-label="Navegação principal"><a href="#produto">Produto</a><a href="#fluxo">Fluxo</a><a href="#arquitetura">Arquitetura</a></nav>
+    <a class="source-link" href="https://github.com/kahfontess/creator-platform">Ver código</a>
+  </header>
+  <main id="conteudo">
+    <section class="hero wrap" id="inicio" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow">PROJETO PESSOAL · MVP</p>
+        <h1 id="titulo">Da campanha<br>à entrega.<br><em>Uma operação mais clara.</em></h1>
+        <p class="lead">Um espaço de trabalho para conectar marcas, criadores, responsáveis e prazos. Menos informação dispersa. Mais contexto para acompanhar cada entrega.</p>
+        <div class="actions"><a class="button" href="#fluxo">Conhecer o fluxo</a><a class="text-link" href="#produto">Explorar as telas</a></div>
+        <p class="context">Apresentação pública por Carlos Fontes. A aplicação completa funciona em demonstração local com dados fictícios.</p>
+      </div>
+      <figure class="hero-screen">
+        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><small>Creator Platform · Visão geral</small></div>
+        <a href="screens/dashboard-desktop.png" class="screen-link" data-screen="desktop" aria-label="Ampliar captura real do painel desktop"><img src="screens/dashboard-desktop.png" width="1280" height="1316" alt="Painel da agência fictícia Aurora Studio, com uma campanha em andamento e três entregas pendentes."></a>
+        <figcaption>Captura do MVP local · dados sintéticos · 18 nov. 2026</figcaption>
+      </figure>
+    </section>
+
+    <section class="intro-band" aria-label="Escopo do projeto"><div class="wrap band-inner"><p>Campanhas têm muitas etapas.<br><strong>O contexto precisa acompanhar todas elas.</strong></p><p>O MVP explora uma operação de agência boutique: do cadastro da marca ao acompanhamento de conteúdo. A utilidade para equipes reais ainda depende de entrevistas e piloto.</p></div></section>
+
+    <section class="section wrap" id="produto" aria-labelledby="produto-titulo">
+      <div class="section-heading"><div><p class="eyebrow">DENTRO DO PRODUTO</p><h2 id="produto-titulo">Uma visão da operação.<br><em>Em telas de verdade.</em></h2></div><p>As imagens abaixo foram capturadas durante a verificação do MVP. Aurora Studio, pessoas, marcas e números são exemplos fictícios.</p></div>
+      <div class="gallery">
+        <div class="gallery-controls" role="group" aria-label="Formato da captura"><button type="button" aria-pressed="true" data-view="desktop">Desktop</button><button type="button" aria-pressed="false" data-view="mobile">Mobile</button></div>
+        <figure id="desktop-view" class="gallery-panel"><a class="screen-link" href="screens/dashboard-desktop.png" data-screen="desktop" aria-label="Ampliar captura desktop"><img src="screens/dashboard-desktop.png" width="1280" height="1316" loading="lazy" alt="Visão geral desktop: indicadores, campanha e tabela de entregas com prazo e status."></a><figcaption>Visão geral: indicadores calculados a partir das entregas e campanhas da organização.</figcaption></figure>
+        <figure id="mobile-view" class="gallery-panel mobile-panel" hidden><a class="screen-link" href="screens/dashboard-mobile.png" data-screen="mobile" aria-label="Ampliar captura mobile"><img src="screens/dashboard-mobile.png" width="375" height="1758" loading="lazy" alt="Visão geral mobile com navegação compacta, indicadores em duas colunas e campanha."></a><figcaption>Layout mobile do mesmo MVP, com navegação compacta e conteúdo adaptado.</figcaption></figure>
+        <p class="gallery-note">Selecione uma imagem para ampliá-la. Estas capturas não são a aplicação interativa.</p>
+      </div>
+    </section>
+
+    <section class="flow-section" id="fluxo" aria-labelledby="fluxo-titulo"><div class="wrap section">
+      <div class="section-heading"><div><p class="eyebrow">DO BRIEFING AO ACOMPANHAMENTO</p><h2 id="fluxo-titulo">Cada etapa deixa<br><em>o próximo passo claro.</em></h2></div><p>Selecione uma etapa para conhecer o que já está implementado na demonstração local.</p></div>
+      <div class="flow-layout">
+        <div class="steps" role="tablist" aria-label="Etapas da operação" aria-orientation="vertical">
+          <button id="tab-contexto" role="tab" aria-selected="true" aria-controls="etapa-contexto" tabindex="0">Marcas e criadores<span>Organizar o contexto</span></button>
+          <button id="tab-campanha" role="tab" aria-selected="false" aria-controls="etapa-campanha" tabindex="-1">Campanhas<span>Planejar a execução</span></button>
+          <button id="tab-entrega" role="tab" aria-selected="false" aria-controls="etapa-entrega" tabindex="-1">Entregas<span>Acompanhar o conteúdo</span></button>
+          <button id="tab-painel" role="tab" aria-selected="false" aria-controls="etapa-painel" tabindex="-1">Visão geral<span>Identificar prioridades</span></button>
+        </div>
+        <div class="step-detail">
+          <article id="etapa-contexto" role="tabpanel" aria-labelledby="tab-contexto" tabindex="0"><p class="eyebrow">A BASE DA OPERAÇÃO</p><h3>Cadastros que acompanham o trabalho.</h3><p>Marcas e criadores podem ser cadastrados, editados, encontrados por busca e arquivados. O histórico é preservado para manter os vínculos das campanhas.</p><ul><li>Dados vinculados à organização ativa.</li><li>Validação de campos no servidor.</li><li>Estados vazios e filtros na interface.</li></ul></article>
+          <article id="etapa-campanha" role="tabpanel" aria-labelledby="tab-campanha" tabindex="0" hidden><p class="eyebrow">PLANEJAMENTO COM CONTEXTO</p><h3>Briefing, pessoas e datas no mesmo lugar.</h3><p>Uma campanha reúne marca, criadores, responsável, briefing, orçamento e período. As mudanças de estado deixam um histórico do andamento.</p><div class="state-flow" aria-label="Estados da campanha"><span>Rascunho</span><span>Planejada</span><span>Em andamento</span></div><p class="small">Valores são dados de planejamento; não representam cobranças ou receita real.</p></article>
+          <article id="etapa-entrega" role="tabpanel" aria-labelledby="tab-entrega" tabindex="0" hidden><p class="eyebrow">ACOMPANHAMENTO DO CONTEÚDO</p><h3>De uma pendência a uma entrega publicada.</h3><p>Cada entrega tem prazo, criador, campanha e status. A equipe pode informar um link HTTPS e registrar comentários internos durante a revisão.</p><div class="state-flow" aria-label="Estados da entrega"><span>Em produção</span><span>Em revisão</span><span>Aprovada</span><span>Publicada</span></div><p class="small">O status é atualizado pela equipe. O MVP não publica conteúdo em redes sociais. Upload de arquivos permanece desativado.</p></article>
+          <article id="etapa-painel" role="tabpanel" aria-labelledby="tab-painel" tabindex="0" hidden><p class="eyebrow">O QUE PEDE ATENÇÃO</p><h3>Indicadores derivados dos registros.</h3><p>O painel reúne campanhas em andamento e entregas pendentes, atrasadas ou em revisão. Cada indicador leva aos registros correspondentes na aplicação local.</p><ul><li>Contagens calculadas por organização.</li><li>Prazos apresentados no fuso de São Paulo.</li><li>Dados preservados ao recarregar a demonstração local.</li></ul></article>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="section wrap" id="arquitetura" aria-labelledby="arquitetura-titulo">
+      <div class="section-heading"><div><p class="eyebrow">COMO FOI CONSTRUÍDO</p><h2 id="arquitetura-titulo">Uma base funcional.<br><em>Limites bem definidos.</em></h2></div><p>Monólito Next.js com TypeScript, regras no servidor e isolamento por organização. Projeto pessoal em desenvolvimento, sem clientes ou operação comercial declarados.</p></div>
+      <div class="architecture"><div><h3>Interface e aplicação</h3><p>Next.js · React · TypeScript</p><p>Rotas, formulários, validações e estados de operação em português.</p></div><div><h3>Dados e autorização</h3><p>Supabase · PostgreSQL · RLS</p><p>Migrações e políticas SQL preparadas. Demonstração local persistida em JSON, separada do ambiente de produção.</p></div><div><h3>Verificação</h3><p>Vitest · PGlite · Playwright</p><p>42 testes de regras, interface e SQL, incluindo 13 de RLS, mais três jornadas E2E aprovadas na verificação de 18 nov. 2026.</p></div></div>
+      <div class="limits"><h3>O que esta publicação oferece</h3><p>Uma apresentação estática do MVP e acesso ao código-fonte. Para usar cadastros e campanhas, execute a aplicação local seguindo o README.</p><p>Supabase Auth/Storage reais e billing externo ainda precisam de configuração e homologação. O MVP não envia e-mails, não cobra pagamentos e não oferece upload ativo. Os testes SQL embarcados não substituem a validação dos serviços Supabase.</p></div>
+    </section>
+
+    <section class="closing"><div class="wrap closing-inner"><div><p class="eyebrow">CÓDIGO E CONTINUIDADE</p><h2>Explore a construção<br><em>por trás das telas.</em></h2><p>O repositório reúne a aplicação completa, instruções locais, arquitetura, testes e pendências para um futuro piloto.</p></div><a class="button" href="https://github.com/kahfontess/creator-platform">Abrir repositório</a></div></section>
+  </main>
+  <footer class="wrap footer"><p>Creator Platform · Projeto pessoal de Carlos Fontes</p><a href="#inicio">Voltar ao início</a></footer>
+  <dialog id="screen-dialog" aria-labelledby="screen-title"><div class="dialog-bar"><h2 id="screen-title">Captura do MVP</h2><button type="button" id="close-screen">Fechar</button></div><img id="full-screen" alt=""><p class="small">Captura real da demonstração local, com dados fictícios.</p></dialog>
+</body>
+</html>

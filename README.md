@@ -1,6 +1,14 @@
 # Creator Platform
 
-Aplicação local em pt-BR para agências boutique: organização → marca → criador → campanha → entrega → painel. **Funcional em demonstração persistente; integração de piloto real ainda parcial.** Nenhuma publicação, conta externa, e-mail ou cobrança real foi realizada.
+Projeto pessoal de Carlos Fontes: aplicação em pt-BR para agências boutique, com o fluxo organização → marca → criador → campanha → entrega → painel. **Funcional em demonstração local persistente; integração de piloto real ainda parcial.** Não é um projeto acadêmico nem um serviço comercial em operação.
+
+## Apresentação pública e aplicação local
+
+A publicação de portfólio é uma **apresentação estática do MVP**, separada da aplicação completa. Mostra capturas reais da agência fictícia Aurora Studio, um roteiro navegável das funcionalidades e a arquitetura. Não oferece login, cadastros online, cobrança, upload ou conexão a contas externas.
+
+Código-fonte: [kahfontess/creator-platform](https://github.com/kahfontess/creator-platform). A apresentação é preparada em `dist/presentation` com `npm run presentation:build`; o endereço publicado e as verificações constam em [PRESENTATION.md](docs/PRESENTATION.md). O workflow `presentation.yml` publica apenas cinco arquivos permitidos e `.nojekyll`, sem dependências da aplicação, arquivos `.env` ou registros locais.
+
+Para usar a aplicação completa, siga as instruções locais abaixo. `DEMO_MODE` continua bloqueado em produção. Supabase e billing reais continuam pendentes; a apresentação não altera esses limites.
 
 ## Abrir e executar neste computador
 
@@ -89,6 +97,6 @@ Próxima integração: conta de teste e política comercial aprovadas, segredo n
 
 Arquitetura, riscos, operações e limites estão em `docs/`. O plano e o prompt originais foram preservados integralmente. Leia `docs/NEXT_STEPS.md` para retomar. Não avançar para convidados/MediaKit ou outros P1 antes da estabilização e decisão do fundador.
 
-Git é local; não há remoto ou deploy. Depois de revisar mudanças: `git status`, `git add` seletivo, `git commit`. Configurar remoto, push, compartilhamento e staging exigem autorização separada. Release de staging: seguir `docs/DEPLOY_CHECKLIST.md`, revisar lockfile, empacotar somente código, revisar segredos e riscos, aprovar operação e então publicar no host escolhido.
+O código está versionado em `kahfontess/creator-platform`. A decisão de 1 dez. 2026 autoriza a publicação da apresentação no portfólio, mantendo a aplicação completa local. Os documentos de 17–18 nov. preservam o diagnóstico da entrega inicial; não representam o estado atual do remoto. Uma futura implantação da aplicação completa deve seguir `docs/DEPLOY_CHECKLIST.md`, validar os serviços reais e receber autorização para esse novo escopo.
 
 Sem licença pública até decisão do titular. Dependências de terceiros preservam suas próprias licenças; veja `docs/DEPENDENCIES.md`.

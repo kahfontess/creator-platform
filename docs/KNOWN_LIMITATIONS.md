@@ -12,6 +12,6 @@
 - Preços, limites técnicos e textos comerciais são hipóteses. Estado de assinatura demo não é cobrança paga.
 - Backup PostgreSQL/Storage, exportação/exclusão, contratos, política de retenção e termos finais ainda pendentes. Avisos de demonstração não equivalem a revisão jurídica ou LGPD integral.
 - Fuso fixo America/Sao_Paulo, sem configuração por organização. Arquivamento de marca/criador preserva histórico; campanhas encerram por estados, sem exclusão física. Estados terminais não reabrem nesta versão.
-- CI YAML preparado, não executado em GitHub. Não há remoto/push/deploy/domínio e não foi escolhida licença do código.
+- O código já está no GitHub. A publicação autorizada em 1 dez. 2026 é somente a apresentação estática; a aplicação autenticada segue local. Resultados atuais da apresentação em PRESENTATION.md. Não foi escolhida licença do código.
 
 Veja PROGRESSO para checks realmente executados, falhas corrigidas, cobertura e E2E, sem presumir aprovação de piloto.
